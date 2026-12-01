@@ -3,7 +3,47 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Generador de Códigos QR</title>
+<title>Generador de Códigos QR Gratis – Crea y Descarga tu QR en PNG</title>
+<meta name="description" content="Crea códigos QR gratis al instante: pega una URL o texto, personaliza colores y estilo, y descárgalo en PNG en alta resolución. Sin registro, sin marcas de agua y sin caducidad.">
+<meta name="keywords" content="generador de códigos QR, crear código QR gratis, código QR, QR personalizado, QR en PNG, generar QR online">
+<meta name="robots" content="index, follow">
+<meta name="author" content="JonyPublico">
+<meta name="theme-color" content="#2f6fed">
+<link rel="canonical" href="https://jonypublico.github.io/generador-qr/">
+
+<!-- Open Graph (Facebook, WhatsApp, LinkedIn…) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Generador de Códigos QR">
+<meta property="og:title" content="Generador de Códigos QR Gratis – Crea y Descarga tu QR en PNG">
+<meta property="og:description" content="Pega una URL o texto, personaliza los colores y descarga tu código QR en PNG. Gratis, sin registro y sin caducidad.">
+<meta property="og:url" content="https://jonypublico.github.io/generador-qr/">
+<meta property="og:image" content="https://jonypublico.github.io/generador-qr/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Generador de códigos QR gratis con vista previa en tiempo real">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Generador de Códigos QR Gratis – Crea y Descarga tu QR en PNG">
+<meta name="twitter:description" content="Pega una URL o texto, personaliza los colores y descarga tu código QR en PNG. Gratis y sin registro.">
+<meta name="twitter:image" content="https://jonypublico.github.io/generador-qr/og-image.png">
+
+<!-- Datos estructurados para Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Generador de Códigos QR",
+  "url": "https://jonypublico.github.io/generador-qr/",
+  "description": "Herramienta gratuita para crear códigos QR personalizados a partir de una URL o texto y descargarlos en PNG.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Cualquiera (navegador web)",
+  "inLanguage": "es",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+}
+</script>
 <style>
   :root {
     --bg: #f4f5f7;
@@ -181,6 +221,45 @@
     font-size: 0.9rem; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s;
   }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* Guía y preguntas frecuentes */
+  .guide { max-width: 1040px; margin: 0 auto; padding: 20px 20px 8px; }
+  .guide .card { padding: 28px; }
+  .guide h2 { margin: 0 0 10px; font-size: 1.35rem; letter-spacing: -0.01em; }
+  .guide h3 { margin: 28px 0 10px; font-size: 1.1rem; }
+  .guide p, .guide li { color: var(--text); max-width: 72ch; }
+  .guide .lead { color: var(--muted); margin-top: 0; }
+  .steps { padding-left: 1.3em; margin: 12px 0 0; }
+  .steps li { margin-bottom: 8px; }
+  .faq details { border-top: 1px solid var(--border); padding: 14px 0; }
+  .faq details:last-child { border-bottom: 1px solid var(--border); }
+  .faq summary {
+    cursor: pointer; font-weight: 600; list-style: none;
+    display: flex; justify-content: space-between; gap: 16px;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; color: var(--accent); font-size: 1.3rem; line-height: 1; }
+  .faq details[open] summary::after { content: "−"; }
+  .faq summary h3 { margin: 0; font-size: 1rem; font-weight: 600; }
+  .faq details p { margin: 10px 0 0; color: var(--muted); }
+
+  /* Pie de página */
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 28px 20px 48px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+    color: var(--muted); font-size: 0.9rem;
+  }
+  footer p { margin: 0; }
+  .bmc {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #ffdd00; color: #000; text-decoration: none;
+    font-weight: 700; padding: 10px 18px; border-radius: 10px;
+    border: 1px solid rgba(0,0,0,.08);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .bmc:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(0,0,0,.15); }
+  .bmc:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .bmc span { font-size: 1.2rem; }
 </style>
 </head>
 <body>
@@ -276,6 +355,59 @@
     </div>
   </aside>
 </main>
+
+<section class="guide" aria-labelledby="guia-titulo">
+  <div class="card">
+    <h2 id="guia-titulo">Cómo crear un código QR gratis</h2>
+    <p class="lead">Con este generador puedes crear un código QR gratis en segundos, sin registrarte y sin instalar nada. Sigue estos pasos:</p>
+    <ol class="steps">
+      <li><strong>Escribe o pega el contenido.</strong> Introduce la URL de tu web, un perfil de redes sociales, un número de teléfono o cualquier texto en el campo «URL o texto».</li>
+      <li><strong>Personaliza los colores.</strong> Elige el color del código y del fondo, o usa una de las combinaciones predefinidas. También puedes usar un fondo transparente.</li>
+      <li><strong>Ajusta el diseño.</strong> Selecciona el estilo de los módulos (cuadrado, redondeado o puntos), el tamaño en píxeles y el margen.</li>
+      <li><strong>Comprueba la vista previa.</strong> El código QR se actualiza en tiempo real; escanéalo con la cámara de tu móvil para verificar que funciona.</li>
+      <li><strong>Descárgalo en PNG.</strong> Pulsa «Descargar PNG» y úsalo en tu web, tarjetas de visita, carteles, menús o envases.</li>
+    </ol>
+
+    <h2 style="margin-top:32px">Preguntas frecuentes</h2>
+    <div class="faq">
+      <details open>
+        <summary><h3>¿Es realmente gratis? ¿El código QR caduca?</h3></summary>
+        <p>Sí, es totalmente gratis, sin registro y sin marcas de agua. Los códigos son <strong>estáticos</strong>: la información va guardada dentro del propio código, así que funcionarán para siempre y no dependen de ningún servidor ni suscripción.</p>
+      </details>
+      <details>
+        <summary><h3>¿Qué puedo convertir en un código QR?</h3></summary>
+        <p>Cualquier texto: enlaces a páginas web, perfiles de Instagram o TikTok, enlaces a WhatsApp (https://wa.me/número), direcciones de correo, números de teléfono, coordenadas de Google Maps o un mensaje de texto. Al escanearlo, el móvil mostrará el texto o abrirá el enlace.</p>
+      </details>
+      <details>
+        <summary><h3>¿Mis datos están seguros?</h3></summary>
+        <p>Sí. El código QR se genera directamente en tu navegador; el texto que escribes no se envía ni se guarda en ningún servidor. Incluso puedes usar la herramienta sin conexión a internet una vez cargada.</p>
+      </details>
+      <details>
+        <summary><h3>¿Puedo cambiar los colores sin que deje de funcionar?</h3></summary>
+        <p>Sí, siempre que haya suficiente contraste. Usa un color oscuro para el código sobre un fondo claro: muchos lectores no reconocen códigos invertidos (claros sobre fondo oscuro). La herramienta te avisa automáticamente si el contraste es demasiado bajo.</p>
+      </details>
+      <details>
+        <summary><h3>¿Qué tamaño debe tener un código QR para imprimirlo?</h3></summary>
+        <p>Como regla general, el código debe medir al menos 2 × 2 cm, y su lado debe ser aproximadamente una décima parte de la distancia desde la que se escaneará (por ejemplo, 10 cm para leerlo a 1 metro). Para impresión, descárgalo a 1024 px o más y deja siempre el margen blanco alrededor.</p>
+      </details>
+      <details>
+        <summary><h3>¿Qué es el nivel de corrección de errores?</h3></summary>
+        <p>Es la capacidad del código para seguir leyéndose aunque esté sucio, rayado o parcialmente tapado. El nivel L recupera hasta un 7 % de daño, M un 15 %, Q un 25 % y H un 30 %. Un nivel más alto hace el código más denso; el nivel M es el más equilibrado para la mayoría de usos.</p>
+      </details>
+      <details>
+        <summary><h3>¿Por qué mi código QR no se escanea?</h3></summary>
+        <p>Las causas más comunes son poco contraste entre colores, colores invertidos, un margen demasiado pequeño, un tamaño de impresión insuficiente o un texto muy largo que genera un código demasiado denso. Para enlaces largos, prueba a acortar la URL o a bajar el nivel de corrección de errores.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Generador de Códigos QR · Gratis y sin registro · Los códigos se generan en tu navegador.</p>
+  <a class="bmc" href="https://www.buymeacoffee.com/JonyPublico" target="_blank" rel="noopener">
+    <span aria-hidden="true">☕</span> Invítame a un café
+  </a>
+</footer>
 
 <div class="toast" id="toast"></div>
 
