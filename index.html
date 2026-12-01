@@ -44,6 +44,49 @@
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Es realmente gratis? ¿El código QR caduca?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí, es totalmente gratis, sin registro y sin marcas de agua. Los códigos son estáticos: la información va guardada dentro del propio código, así que funcionarán para siempre y no dependen de ningún servidor ni suscripción." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué puedo convertir en un código QR?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Cualquier texto: enlaces a páginas web, perfiles de Instagram o TikTok, enlaces a WhatsApp (https://wa.me/número), direcciones de correo, números de teléfono, coordenadas de Google Maps o un mensaje de texto. Al escanearlo, el móvil mostrará el texto o abrirá el enlace." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Mis datos están seguros?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. El código QR se genera directamente en tu navegador; el texto que escribes no se envía ni se guarda en ningún servidor. Incluso puedes usar la herramienta sin conexión a internet una vez cargada." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cambiar los colores sin que deje de funcionar?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí, siempre que haya suficiente contraste. Usa un color oscuro para el código sobre un fondo claro: muchos lectores no reconocen códigos invertidos (claros sobre fondo oscuro). La herramienta te avisa automáticamente si el contraste es demasiado bajo." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué tamaño debe tener un código QR para imprimirlo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Como regla general, el código debe medir al menos 2 × 2 cm, y su lado debe ser aproximadamente una décima parte de la distancia desde la que se escaneará (por ejemplo, 10 cm para leerlo a 1 metro). Para impresión, descárgalo a 1024 px o más y deja siempre el margen blanco alrededor." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es el nivel de corrección de errores?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Es la capacidad del código para seguir leyéndose aunque esté sucio, rayado o parcialmente tapado. El nivel L recupera hasta un 7 % de daño, M un 15 %, Q un 25 % y H un 30 %. Un nivel más alto hace el código más denso; el nivel M es el más equilibrado para la mayoría de usos." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué mi código QR no se escanea?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Las causas más comunes son poco contraste entre colores, colores invertidos, un margen demasiado pequeño, un tamaño de impresión insuficiente o un texto muy largo que genera un código demasiado denso. Para enlaces largos, prueba a acortar la URL o a bajar el nivel de corrección de errores." }
+    }
+  ]
+}
+</script>
 <style>
   :root {
     --bg: #f4f5f7;
